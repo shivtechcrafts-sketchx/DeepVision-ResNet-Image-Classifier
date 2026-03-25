@@ -67,5 +67,7 @@ It includes:
 - ✅ Clean UI
 
 ---
+
 👨‍💻 Author
+
 Shiv Kumavat
