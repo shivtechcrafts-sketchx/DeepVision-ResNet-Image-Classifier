@@ -68,6 +68,6 @@ It includes:
 
 ---
 
-👨‍💻 Author
+## 👨‍💻 Author
 
 Shiv Kumavat
